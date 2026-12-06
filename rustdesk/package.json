@@ -1,0 +1,15 @@
+{
+  "name": "rustdesk-railway-web-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Standalone RustDesk Remote Access Web Server & API Backend for Railway (Root Directory: /rustdesk)",
+  "type": "module",
+  "main": "server.mjs",
+  "scripts": {
+    "start": "node server.mjs",
+    "dev": "node server.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

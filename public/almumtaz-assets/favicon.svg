@@ -1,0 +1,32 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="ring" x1="12%" y1="8%" x2="88%" y2="92%">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="30%" stop-color="#0284C7" />
+      <stop offset="60%" stop-color="#1E3A8A" />
+      <stop offset="100%" stop-color="#22D3EE" />
+    </linearGradient>
+    <linearGradient id="ind" x1="50%" y1="0%" x2="10%" y2="100%">
+      <stop offset="0%" stop-color="#60A5FA" />
+      <stop offset="45%" stop-color="#1E3A8A" />
+      <stop offset="100%" stop-color="#091034" />
+    </linearGradient>
+    <linearGradient id="cyn" x1="15%" y1="5%" x2="90%" y2="95%">
+      <stop offset="0%" stop-color="#E0F2FE" />
+      <stop offset="30%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#0369A1" />
+    </linearGradient>
+    <linearGradient id="red" x1="0%" y1="50%" x2="100%" y2="25%">
+      <stop offset="0%" stop-color="#991B1B" />
+      <stop offset="55%" stop-color="#EF4444" />
+      <stop offset="100%" stop-color="#991B1B" />
+    </linearGradient>
+  </defs>
+  <circle cx="100" cy="100" r="88" fill="#FFFFFF" />
+  <circle cx="100" cy="100" r="88" fill="none" stroke="url(#ring)" stroke-width="15" />
+  <circle cx="100" cy="100" r="88" fill="none" stroke="#0B1F54" stroke-width="6.5" stroke-opacity="0.65" />
+  <circle cx="100" cy="100" r="95" fill="none" stroke="#7DD3FC" stroke-width="1.6" />
+  <polygon points="100,28 32,142 66,130 92,58" fill="url(#ind)" />
+  <polygon points="100,28 168,142 143,125 89,58" fill="url(#cyn)" />
+  <polygon points="32,142 141,117 168,142" fill="url(#red)" />
+</svg>

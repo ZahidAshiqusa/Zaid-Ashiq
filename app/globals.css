@@ -1,0 +1,395 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@theme inline {
+  --font-gaming: 'Orbitron', 'Outfit', ui-sans-serif, system-ui, sans-serif;
+  --font-display: 'Outfit', 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
+  --font-sans: 'Plus Jakarta Sans', 'DM Sans', ui-sans-serif, system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+}
+
+:root {
+  --font-dm-sans: 'DM Sans', ui-sans-serif, system-ui, sans-serif;
+  --font-gaming: 'Orbitron', ui-sans-serif, system-ui, sans-serif;
+  --font-outfit: 'Outfit', ui-sans-serif, system-ui, sans-serif;
+  --font-jakarta: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html,
+  body {
+    min-height: 100%;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    background-color: #f6f7f9;
+    color: #0f172a;
+    overflow-x: hidden;
+    overflow-y: auto;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+}
+
+/* Custom sleek dark scrollbar for overlay cards */
+.studio-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(34, 211, 238, 0.35) transparent;
+}
+
+.studio-scroll::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+.studio-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.studio-scroll::-webkit-scrollbar-thumb {
+  background: rgba(34, 211, 238, 0.32);
+  border-radius: 9999px;
+}
+
+.studio-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(34, 211, 238, 0.58);
+}
+
+/* Tactical Gaming HUD Surface */
+.glass-panel {
+  background: linear-gradient(
+    160deg,
+    rgba(10, 16, 32, 0.94) 0%,
+    rgba(6, 9, 20, 0.92) 100%
+  );
+  border: 1px solid rgba(56, 189, 248, 0.25);
+  box-shadow:
+    0 24px 64px -12px rgba(0, 0, 0, 0.82),
+    0 0 28px -8px rgba(34, 211, 238, 0.18),
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.08);
+}
+
+.glass-dock {
+  background: linear-gradient(
+    180deg,
+    rgba(11, 18, 36, 0.95) 0%,
+    rgba(6, 9, 20, 0.95) 100%
+  );
+  border: 1px solid rgba(56, 189, 248, 0.28);
+  box-shadow:
+    0 18px 48px -8px rgba(0, 0, 0, 0.84),
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.1);
+}
+
+/* Chamfered Gaming HUD Polygon Clips */
+.clip-game-card {
+  clip-path: polygon(
+    0 14px,
+    14px 0,
+    calc(100% - 14px) 0,
+    100% 14px,
+    100% calc(100% - 14px),
+    calc(100% - 14px) 100%,
+    14px 100%,
+    0 calc(100% - 14px)
+  );
+}
+
+.clip-game-btn {
+  clip-path: polygon(
+    0 8px,
+    8px 0,
+    100% 0,
+    100% calc(100% - 8px),
+    calc(100% - 8px) 100%,
+    0 100%
+  );
+}
+
+/* Gaming Cyber Tactical Grid */
+.gaming-cyber-grid {
+  background-image:
+    linear-gradient(to right, rgba(34, 211, 238, 0.08) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(34, 211, 238, 0.08) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+/* Gaming Button Hover Sweep Sheen */
+.game-btn-sheen {
+  position: relative;
+  overflow: hidden;
+}
+
+.game-btn-sheen::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  width: 45%;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.18),
+    transparent
+  );
+  transform: translateX(-160%) skewX(-22deg);
+  transition: transform 0.55s cubic-bezier(0.16, 1, 0.3, 1);
+  pointer-events: none;
+}
+
+.game-btn-sheen:hover::after {
+  transform: translateX(320%) skewX(-22deg);
+}
+
+/* Gaming Dashboard Fade-In + Zoom-In Choreography */
+@keyframes gameDashboardFadeZoomIn {
+  0% {
+    opacity: 0;
+    transform: translateY(14px) scale(0.94);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes gameTextFadeIn {
+  0% {
+    opacity: 0;
+    transform: translateY(8px);
+    letter-spacing: 0.09em;
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+    letter-spacing: inherit;
+  }
+}
+
+@keyframes gameTextFadeOut {
+  0% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+}
+
+@keyframes hudSectorBanner {
+  0% {
+    opacity: 0;
+    transform: scale(0.92) translateY(8px);
+  }
+  18% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+  78% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(1.04) translateY(-10px);
+  }
+}
+
+@keyframes hudScanLineSweep {
+  0% {
+    transform: translateX(-100%);
+    opacity: 0.2;
+  }
+  50% {
+    opacity: 0.95;
+  }
+  100% {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+}
+
+@keyframes sectorShockwave {
+  0% {
+    opacity: 0.65;
+    transform: scale(0.45);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(1.85);
+  }
+}
+
+.animate-game-dashboard {
+  animation: gameDashboardFadeZoomIn 0.36s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-text-fade-in {
+  animation: gameTextFadeIn 0.42s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-text-fade-out {
+  animation: gameTextFadeOut 0.26s ease-in forwards;
+}
+
+.animate-hud-sector-banner {
+  animation: hudSectorBanner 1.15s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-hud-scan-sweep {
+  animation: hudScanLineSweep 0.75s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-sector-shockwave {
+  animation: sectorShockwave 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Cute Sitting Kawaii Cat SVG Loader Keyframes (Animated Eyes, Head Tilt & Tail Wag) */
+@keyframes catSittingHeadTilt {
+  0%, 100% {
+    transform: translateY(0px) rotate(-3.2deg);
+  }
+  50% {
+    transform: translateY(-2.5px) rotate(3.2deg);
+  }
+}
+
+@keyframes catSittingEyeLook {
+  0%, 18%, 100% {
+    transform: translate(0px, 0px);
+  }
+  28%, 44% {
+    transform: translate(-3.8px, -1.2px);
+  }
+  56%, 74% {
+    transform: translate(3.8px, -1.2px);
+  }
+  82%, 92% {
+    transform: translate(0px, -2.2px);
+  }
+}
+
+@keyframes catSittingEyeBlink {
+  0%, 42%, 48%, 92%, 98%, 100% {
+    transform: scaleY(1);
+  }
+  45%, 95% {
+    transform: scaleY(0.08);
+  }
+}
+
+@keyframes catSittingSparklePulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.16);
+  }
+}
+
+@keyframes catSittingTailWag {
+  0%, 100% {
+    transform: rotate(-7deg);
+  }
+  50% {
+    transform: rotate(9deg);
+  }
+}
+
+@keyframes catSittingEarLeft {
+  0%, 70%, 100% {
+    transform: rotate(0deg);
+  }
+  80% {
+    transform: rotate(-5deg);
+  }
+}
+
+@keyframes catSittingEarRight {
+  0%, 25%, 100% {
+    transform: rotate(0deg);
+  }
+  35% {
+    transform: rotate(5deg);
+  }
+}
+
+@keyframes catSittingShadow {
+  0%, 100% {
+    transform: scaleX(1);
+    opacity: 0.14;
+  }
+  50% {
+    transform: scaleX(0.93);
+    opacity: 0.1;
+  }
+}
+
+.cat-sitting-head {
+  transform-origin: 110px 104px;
+  animation: catSittingHeadTilt 1.5s ease-in-out infinite;
+}
+
+.cat-sitting-eyes-look {
+  animation: catSittingEyeLook 2.2s ease-in-out infinite;
+}
+
+.cat-sitting-eye-left {
+  transform-origin: 83px 82px;
+  animation: catSittingEyeBlink 2.6s ease-in-out infinite;
+}
+
+.cat-sitting-eye-right {
+  transform-origin: 137px 82px;
+  animation: catSittingEyeBlink 2.6s ease-in-out infinite;
+}
+
+.cat-sitting-sparkle {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: catSittingSparklePulse 1.1s ease-in-out infinite;
+}
+
+.cat-sitting-tail {
+  transform-origin: 146px 160px;
+  animation: catSittingTailWag 1.1s ease-in-out infinite;
+}
+
+.cat-sitting-ear-l {
+  transform-origin: 68px 46px;
+  animation: catSittingEarLeft 2.2s ease-in-out infinite;
+}
+
+.cat-sitting-ear-r {
+  transform-origin: 152px 46px;
+  animation: catSittingEarRight 2.2s ease-in-out infinite;
+}
+
+.cat-sitting-shadow {
+  transform-origin: 112px 186px;
+  animation: catSittingShadow 1.5s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-game-dashboard,
+  .animate-text-fade-in,
+  .animate-text-fade-out,
+  .animate-hud-sector-banner,
+  .animate-hud-scan-sweep,
+  .animate-sector-shockwave,
+  .cat-sitting-head,
+  .cat-sitting-eyes-look,
+  .cat-sitting-eye-left,
+  .cat-sitting-eye-right,
+  .cat-sitting-sparkle,
+  .cat-sitting-tail,
+  .cat-sitting-ear-l,
+  .cat-sitting-ear-r,
+  .cat-sitting-shadow {
+    animation: none;
+  }
+}
+

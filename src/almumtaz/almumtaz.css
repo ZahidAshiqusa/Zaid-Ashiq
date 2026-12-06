@@ -1,0 +1,639 @@
+
+.almumtaz-theme {
+  font-family: var(--font-jakarta), var(--font-dm-sans), system-ui, sans-serif;
+  scroll-behavior: smooth;
+  background-color: #050811;
+  color: #f1f5f9;
+}
+.almumtaz-theme h1,
+.almumtaz-theme h2,
+.almumtaz-theme h3,
+.almumtaz-theme h4,
+.almumtaz-theme .font-display {
+  font-family: var(--font-gaming), var(--font-outfit), system-ui, sans-serif;
+  letter-spacing: 0.02em;
+}
+
+/* Unified Gaming HUD Surface Tokens for Al-Mumtaz Storefront */
+.almumtaz-hud-surface .bg-white,
+.almumtaz-hud-surface .bg-white\/95,
+.almumtaz-hud-surface .bg-white\/90,
+.almumtaz-hud-surface .bg-white\/88,
+.almumtaz-hud-surface .bg-white\/86,
+.almumtaz-hud-surface .bg-white\/84,
+.almumtaz-hud-surface .bg-white\/82,
+.almumtaz-hud-surface .bg-white\/80,
+.almumtaz-hud-surface .bg-white\/76,
+.almumtaz-hud-surface .bg-white\/75,
+.almumtaz-hud-surface .bg-white\/74,
+.almumtaz-hud-surface .bg-white\/72,
+.almumtaz-hud-surface .bg-white\/65,
+.almumtaz-hud-surface .bg-white\/58,
+.almumtaz-hud-surface .bg-white\/55,
+.almumtaz-hud-surface .bg-\[\#F8FAFC\],
+.almumtaz-hud-surface .bg-\[\#F8FAFF\],
+.almumtaz-hud-surface .bg-\[\#F6F8FC\],
+.almumtaz-hud-surface .bg-\[\#F5F6F8\],
+.almumtaz-hud-surface .bg-\[\#F4F6FB\],
+.almumtaz-hud-surface .bg-\[\#F3F5FA\],
+.almumtaz-hud-surface .bg-slate-50,
+.almumtaz-hud-surface .bg-slate-100,
+.almumtaz-hud-surface .bg-slate-200 {
+  background: linear-gradient(
+    160deg,
+    rgba(11, 18, 36, 0.94) 0%,
+    rgba(6, 9, 20, 0.94) 100%
+  ) !important;
+  border-color: rgba(56, 189, 248, 0.24) !important;
+}
+
+.almumtaz-hud-surface .bg-\[\#EEF2FF\],
+.almumtaz-hud-surface .bg-\[\#EEF2FF\]\/90,
+.almumtaz-hud-surface .bg-blue-50\/90,
+.almumtaz-hud-surface .bg-blue-50 {
+  background: rgba(14, 165, 233, 0.14) !important;
+  border-color: rgba(56, 189, 248, 0.35) !important;
+}
+
+.almumtaz-hud-surface .bg-emerald-50,
+.almumtaz-hud-surface .bg-emerald-50\/90 {
+  background: rgba(16, 185, 129, 0.14) !important;
+  border-color: rgba(52, 211, 153, 0.35) !important;
+}
+
+.almumtaz-hud-surface .bg-amber-50,
+.almumtaz-hud-surface .bg-amber-50\/90 {
+  background: rgba(245, 158, 11, 0.14) !important;
+  border-color: rgba(251, 191, 36, 0.35) !important;
+}
+
+.almumtaz-hud-surface .bg-rose-50,
+.almumtaz-hud-surface .bg-rose-50\/90,
+.almumtaz-hud-surface .bg-red-50 {
+  background: rgba(244, 63, 94, 0.14) !important;
+  border-color: rgba(251, 113, 133, 0.35) !important;
+}
+
+/* Preserve clean luminous photo backdrop behind product images */
+.almumtaz-hud-surface .bg-white\/40,
+.almumtaz-hud-surface .bg-white\/85 {
+  background: rgba(248, 250, 252, 0.96) !important;
+}
+
+.almumtaz-hud-surface .text-slate-900,
+.almumtaz-hud-surface .text-slate-950,
+.almumtaz-hud-surface .text-\[\#0F172A\] {
+  color: #f8fafc !important;
+}
+
+.almumtaz-hud-surface .text-slate-800 {
+  color: #e2e8f0 !important;
+}
+
+.almumtaz-hud-surface .text-slate-700,
+.almumtaz-hud-surface .text-slate-600 {
+  color: #cbd5e1 !important;
+}
+
+.almumtaz-hud-surface .text-slate-500,
+.almumtaz-hud-surface .text-slate-400 {
+  color: #94a3b8 !important;
+}
+
+.almumtaz-hud-surface .text-\[\#2F55FF\] {
+  color: #38bdf8 !important;
+}
+
+.almumtaz-hud-surface .text-emerald-700 {
+  color: #6ee7b7 !important;
+}
+
+.almumtaz-hud-surface .text-rose-700,
+.almumtaz-hud-surface .text-rose-600 {
+  color: #fda4af !important;
+}
+
+.almumtaz-hud-surface .border-slate-100,
+.almumtaz-hud-surface .border-slate-200,
+.almumtaz-hud-surface .border-slate-300,
+.almumtaz-hud-surface .border-slate-200\/70,
+.almumtaz-hud-surface .border-slate-200\/60,
+.almumtaz-hud-surface .border-slate-200\/80,
+.almumtaz-hud-surface .border-white\/90,
+.almumtaz-hud-surface .border-white\/85,
+.almumtaz-hud-surface .border-white\/80 {
+  border-color: rgba(56, 189, 248, 0.24) !important;
+}
+
+.almumtaz-hud-surface .divide-slate-100 > :not(:last-child) {
+  border-color: rgba(56, 189, 248, 0.18) !important;
+}
+
+.almumtaz-hud-surface input,
+.almumtaz-hud-surface select,
+.almumtaz-hud-surface textarea {
+  color: #f8fafc !important;
+  background-color: rgba(5, 8, 17, 0.85);
+}
+
+.almumtaz-hud-surface input::placeholder,
+.almumtaz-hud-surface textarea::placeholder {
+  color: #64748b !important;
+}
+
+.almumtaz-hud-surface article {
+  clip-path: polygon(
+    0 12px,
+    12px 0,
+    calc(100% - 12px) 0,
+    100% 12px,
+    100% calc(100% - 12px),
+    calc(100% - 12px) 100%,
+    12px 100%,
+    0 calc(100% - 12px)
+  );
+  border-radius: 0 !important;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@keyframes marqueeScroll {
+  0% {
+    transform: translate3d(0%, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marqueeScroll 36s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+/* ========================================================================== */
+/* First-Visit Brand Splash — Shattered Shards, Ring Lock & Electric Arc      */
+/* ========================================================================== */
+
+@keyframes splashArc1 {
+  0% {
+    opacity: 0;
+    transform: translate(26px, -22px) rotate(36deg) scale(1.16);
+  }
+  20% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 1;
+    transform: translate(0, 0) rotate(0deg) scale(1);
+  }
+}
+
+@keyframes splashArc2 {
+  0% {
+    opacity: 0;
+    transform: translate(0px, 34px) rotate(-32deg) scale(1.16);
+  }
+  20% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 1;
+    transform: translate(0, 0) rotate(0deg) scale(1);
+  }
+}
+
+@keyframes splashArc3 {
+  0% {
+    opacity: 0;
+    transform: translate(-28px, -18px) rotate(-40deg) scale(1.16);
+  }
+  20% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 1;
+    transform: translate(0, 0) rotate(0deg) scale(1);
+  }
+}
+
+@keyframes splashBladeIndigo {
+  0% {
+    opacity: 0;
+    transform: translate(-54px, -24px) rotate(-26deg) scale(0.86);
+  }
+  18% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 1;
+    transform: translate(0, 0) rotate(0deg) scale(1);
+  }
+}
+
+@keyframes splashBladeCyan {
+  0% {
+    opacity: 0;
+    transform: translate(56px, -32px) rotate(28deg) scale(0.86);
+  }
+  18% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 1;
+    transform: translate(0, 0) rotate(0deg) scale(1);
+  }
+}
+
+@keyframes splashBladeRed {
+  0% {
+    opacity: 0;
+    transform: translate(16px, 56px) rotate(-18deg) scale(0.86);
+  }
+  18% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 1;
+    transform: translate(0, 0) rotate(0deg) scale(1);
+  }
+}
+
+@keyframes splashShardIn {
+  0% {
+    opacity: 0;
+    transform: translate(var(--sx), var(--sy)) rotate(var(--sr)) scale(1.25);
+  }
+  25% {
+    opacity: 0.95;
+  }
+  82% {
+    opacity: 0.85;
+    transform: translate(calc(var(--sx) * 0.18), calc(var(--sy) * 0.18)) rotate(calc(var(--sr) * 0.25)) scale(0.65);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(0, 0) rotate(0deg) scale(0.15);
+  }
+}
+
+@keyframes splashRingSeal {
+  0%, 72% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+@keyframes splashEnergyFlash {
+  0%, 34% {
+    opacity: 0;
+    transform: scale(0.35);
+  }
+  44% {
+    opacity: 1;
+    transform: scale(1.12);
+  }
+  62% {
+    opacity: 0.2;
+    transform: scale(1.28);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(1.4);
+  }
+}
+
+@keyframes splashShockwave {
+  0%, 36% {
+    opacity: 0;
+    transform: scale(0.55);
+  }
+  46% {
+    opacity: 0.9;
+    transform: scale(1.02);
+  }
+  72%, 100% {
+    opacity: 0;
+    transform: scale(1.46);
+  }
+}
+
+@keyframes splashLightningSweep {
+  0%, 46% {
+    opacity: 0;
+    stroke-dashoffset: 320;
+  }
+  52% {
+    opacity: 1;
+    stroke-dashoffset: 180;
+  }
+  62% {
+    opacity: 1;
+    stroke-dashoffset: 0;
+  }
+  70% {
+    opacity: 0.95;
+    stroke-dashoffset: -45;
+  }
+  78%, 100% {
+    opacity: 0;
+    stroke-dashoffset: -320;
+  }
+}
+
+@keyframes splashLightningFork {
+  0%, 54% {
+    opacity: 0;
+    stroke-dashoffset: 120;
+  }
+  62% {
+    opacity: 0.95;
+    stroke-dashoffset: 0;
+  }
+  74%, 100% {
+    opacity: 0;
+    stroke-dashoffset: -120;
+  }
+}
+
+@keyframes splashRingCharge {
+  0%, 54% {
+    opacity: 0;
+    stroke-dashoffset: 560;
+  }
+  64% {
+    opacity: 1;
+    stroke-dashoffset: 240;
+  }
+  84% {
+    opacity: 0.85;
+    stroke-dashoffset: -280;
+  }
+  96%, 100% {
+    opacity: 0;
+    stroke-dashoffset: -560;
+  }
+}
+
+@keyframes splashBrandReveal {
+  0%, 50% {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes splashShadowSettle {
+  0% {
+    opacity: 0;
+    transform: scaleX(0.5);
+  }
+  55% {
+    opacity: 1;
+    transform: scaleX(1);
+  }
+  100% {
+    opacity: 1;
+    transform: scaleX(1);
+  }
+}
+
+.splash-ring-arc-1 {
+  animation: splashArc1 0.98s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+.splash-ring-arc-2 {
+  animation: splashArc2 0.98s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+.splash-ring-arc-3 {
+  animation: splashArc3 0.98s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+.splash-ring-seal {
+  animation: splashRingSeal 1.15s ease-out forwards;
+}
+.splash-blade-indigo {
+  animation: splashBladeIndigo 0.95s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+.splash-blade-cyan {
+  animation: splashBladeCyan 0.95s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+.splash-blade-red {
+  animation: splashBladeRed 0.95s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.splash-shard-1 {
+  --sx: -46px;
+  --sy: -38px;
+  --sr: -42deg;
+  animation: splashShardIn 1.05s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+.splash-shard-2 {
+  --sx: 44px;
+  --sy: -42px;
+  --sr: 38deg;
+  animation: splashShardIn 1.02s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+.splash-shard-3 {
+  --sx: 50px;
+  --sy: 36px;
+  --sr: -32deg;
+  animation: splashShardIn 1.08s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+.splash-shard-4 {
+  --sx: -52px;
+  --sy: 40px;
+  --sr: 44deg;
+  animation: splashShardIn 1.04s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+.splash-shard-5 {
+  --sx: 26px;
+  --sy: 44px;
+  --sr: -28deg;
+  animation: splashShardIn 0.98s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+.splash-shard-6 {
+  --sx: -24px;
+  --sy: -44px;
+  --sr: 24deg;
+  animation: splashShardIn 1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.splash-energy-flash {
+  animation: splashEnergyFlash 2.2s ease-out forwards;
+}
+.splash-shockwave {
+  animation: splashShockwave 2.2s ease-out forwards;
+}
+
+.splash-lightning-outer,
+.splash-lightning-core {
+  stroke-dasharray: 290;
+  stroke-dashoffset: 320;
+  animation: splashLightningSweep 2.4s ease-in-out forwards;
+}
+.splash-lightning-fork {
+  stroke-dasharray: 110;
+  stroke-dashoffset: 120;
+  animation: splashLightningFork 2.4s ease-in-out forwards;
+}
+.splash-ring-charge {
+  stroke-dasharray: 165 400;
+  stroke-dashoffset: 560;
+  animation: splashRingCharge 2.5s ease-in-out forwards;
+}
+.splash-brand-reveal {
+  animation: splashBrandReveal 1.65s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+.splash-floor-shadow {
+  animation: splashShadowSettle 1.4s ease-out forwards;
+}
+
+/* ========================================================================== */
+/* Storefront Engagement Micro-Animations (GPU-Only: transform & opacity)     */
+/* ========================================================================== */
+
+@keyframes heroSlideIn {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 10px, 0) scale(0.99);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes floatGentle {
+  0%, 100% {
+    transform: translate3d(0, 0px, 0);
+  }
+  50% {
+    transform: translate3d(0, -6px, 0);
+  }
+}
+
+@keyframes sheenSweep {
+  0% {
+    transform: translateX(-140%) skewX(-22deg);
+  }
+  100% {
+    transform: translateX(260%) skewX(-22deg);
+  }
+}
+
+@keyframes cartBadgePop {
+  0% {
+    transform: scale(1);
+  }
+  40% {
+    transform: scale(1.28);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.animate-hero-slide {
+  animation: heroSlideIn 420ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-float-gentle {
+  animation: floatGentle 5.5s ease-in-out infinite;
+}
+
+.animate-cart-pop {
+  animation: cartBadgePop 340ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.btn-sheen {
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-sheen::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  width: 45%;
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0) 0%,
+    rgba(255, 255, 255, 0.34) 50%,
+    rgba(255, 255, 255, 0) 100%
+  );
+  transform: translateX(-140%) skewX(-22deg);
+  pointer-events: none;
+}
+
+.btn-sheen:hover::after {
+  animation: sheenSweep 680ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee,
+  .animate-hero-slide,
+  .animate-float-gentle,
+  .animate-cart-pop,
+  .splash-ring-arc-1,
+  .splash-ring-arc-2,
+  .splash-ring-arc-3,
+  .splash-ring-seal,
+  .splash-blade-indigo,
+  .splash-blade-cyan,
+  .splash-blade-red,
+  .splash-shard-1,
+  .splash-shard-2,
+  .splash-shard-3,
+  .splash-shard-4,
+  .splash-shard-5,
+  .splash-shard-6,
+  .splash-energy-flash,
+  .splash-shockwave,
+  .splash-lightning-outer,
+  .splash-lightning-core,
+  .splash-lightning-fork,
+  .splash-ring-charge,
+  .splash-brand-reveal,
+  .splash-floor-shadow {
+    animation: none !important;
+    transform: none !important;
+  }
+
+  .btn-sheen:hover::after {
+    animation: none !important;
+  }
+
+  .splash-shard-1,
+  .splash-shard-2,
+  .splash-shard-3,
+  .splash-shard-4,
+  .splash-shard-5,
+  .splash-shard-6,
+  .splash-energy-flash,
+  .splash-shockwave,
+  .splash-lightning-outer,
+  .splash-lightning-core,
+  .splash-lightning-fork,
+  .splash-ring-charge {
+    opacity: 0 !important;
+  }
+}

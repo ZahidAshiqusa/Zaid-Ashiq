@@ -1,0 +1,27 @@
+version: '3.8'
+
+services:
+  rustdesk-web-server:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: rustdesk_web_server
+    ports:
+      - "8080:8080"
+      - "21115:21115"
+      - "21116:21116"
+      - "21116:21116/udp"
+      - "21117:21117"
+      - "21118:21118"
+      - "21119:21119"
+    environment:
+      - PORT=8080
+      - RUSTDESK_DATA_DIR=/data
+      - ADMIN_USERNAME=${ADMIN_USERNAME:-admin}
+      - ADMIN_PASSWORD=${ADMIN_PASSWORD:-admin123}
+      - RUSTDESK_API_SECRET=${RUSTDESK_API_SECRET:-}
+      - RUSTDESK_HOST=${RUSTDESK_HOST:-rustdesk.zahidhussain.dev}
+      - RUSTDESK_RELAY=${RUSTDESK_RELAY:-rustdesk.zahidhussain.dev}
+    volumes:
+      - ./data:/data
+    restart: unless-stopped
